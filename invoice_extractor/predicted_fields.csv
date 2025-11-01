@@ -1,0 +1,4 @@
+invoice_number,date,vendor_name,total_amount,items,Invoice_ID,description
+1001329,5/4/2023,ExcelCult India,2200.00,"[{'item_name': 'Office Chair', 'quantity': 2, 'unit_price': '1100.00', 'amount': '2200.00'}, {'item_name': 'System Generated', 'quantity': 1, 'unit_price': '0.00', 'amount': '1100.00'}]",invoice_1001329,
+2001321,5/4/2023,ExcelCult India,500.00,,invoice_2001321,
+3452334,5/5/2023,ExcelCult India,$50.00,,invoice_3452334,Description Quantity Unit price Amount Total

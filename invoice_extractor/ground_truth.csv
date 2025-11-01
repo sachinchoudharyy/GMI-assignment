@@ -1,0 +1,4 @@
+Invoice_ID,Invoice Number,Date,Vendor Name,Total Amount
+invoice_1001329,1001329,5/4/2023,ExcelCult India,"$2,200.00"
+invoice_2001321,2001321,5/4/2023,ExcelCult India,$500.00
+invoice_3452334,3452334,5/5/2023,ExcelCult India,$50.00
